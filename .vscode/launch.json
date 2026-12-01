@@ -4,7 +4,7 @@
  [
   {
     "type":"chrome",
-    "resquest":"launch",
+    "request":"launch",
     "name":"Abrir HMTL no Chrome",
     "file":"${file}"
 
