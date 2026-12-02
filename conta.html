@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-br" data-bs-theme="dark">
 
 <head>
     <meta charset="UTF-8">
@@ -8,6 +8,8 @@
     <!--Logo na Aba-->
     <title>Conta | Arc Tecnologic</title>
     <!--Nome na Aba-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap -->
     <link rel="stylesheet" href="css/style.css">
     <!--Interligando o Css-->
 </head>
@@ -15,22 +17,30 @@
 <body>
 
     <!--Logo TopBar-->
-    <header class="topbar">
-        <div class="logo-topbar">
-            <img src="Imagens/Tec-Arc.png" alt="Arc_Tecnologic">
-            <!-- Imagem da Logo no topo da aba-->
-        </div>
-        <!--Área do usuário-->
-        <div class="topbar-actions">
-            <nav>
-                <a class="menu-item" href="index.html">Início</a>
-                <a class="menu-item" href="compras.html">Minhas Compras</a>
-                <a class="menu-item" href="carrinho.html">Meu Carrinho</a>
-                <a class="menu-item active" href="conta.html">Conta</a>
-            </nav>
-        </div>
-    </header>
+    <nav class="navbar navbar-expand-lg bg-black border-bottom border-warning-subtle fixed-top">
+        <div class="container-fluid">
 
+            <a class="navbar-brand" href="index.html">
+                <img src="Imagens/Tec-Arc.png" alt="Arc Tecnologic" height="40">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuTopo"
+                aria-controls="menuTopo" aria-expanded="false" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="menuTopo">
+                <ul class="navbar-nav gap-lg-2">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="compras.html">Minhas Compras</a></li>
+                    <li class="nav-item"><a class="nav-link" href="carrinho.html">Meu Carrinho</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="conta.html">Conta</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Conteúdo principal -->
     <main class="main-cart">
         <section class="page">
             <h1>Minha Conta</h1>
@@ -38,6 +48,7 @@
         </section>
     </main>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
     <footer class="footer-cart">©Arc Tecnologic - Álex Nery</footer>
 

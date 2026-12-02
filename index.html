@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-br" data-bs-theme="dark">
 
 <head>
     <meta charset="UTF-8">
@@ -8,49 +8,67 @@
     <!--Logo na Aba-->
     <title>Arc Tecnologic</title>
     <!--Nome na Aba-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap -->
     <link rel="stylesheet" href="css/style.css">
     <!--Interligando o Css-->
 </head>
 
 <body>
+
     <!--Logo TopBar-->
-    <header class="topbar">
-        <div class="logo-topbar">
-            <img src="Imagens/Tec-Arc.png" alt="Arc_Tecnologic">
-            <!-- Imagem da Logo no topo da aba-->
+    <nav class="navbar navbar-expand-lg bg-black border-bottom border-warning-subtle fixed-top">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="index.html">
+                <img src="Imagens/Tec-Arc.png" alt="Arc Tecnologic" height="40">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuTopo"
+                aria-controls="menuTopo" aria-expanded="false" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="menuTopo">
+                <ul class="navbar-nav gap-lg-2">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="compras.html">Minhas Compras</a></li>
+                    <li class="nav-item"><a class="nav-link" href="carrinho.html">Meu Carrinho</a></li>
+                    <li class="nav-item"><a class="nav-link" href="conta.html">Conta</a></li>
+                </ul>
+            </div>
         </div>
-        <!--Área do usuário-->
-        <div class="topbar-actions">
-            <nav>
-                <a class="menu-item active" href="index.html">Início</a>
-                <a class="menu-item" href="compras.html">Minhas Compras</a>
-                <a class="menu-item" href="carrinho.html">Meu Carrinho</a>
-                <a class="menu-item" href="conta.html">Conta</a>
-            </nav>
-        </div>
-    </header>
+    </nav>
+
     <!--Menu Lateral Esquerdo-->
-    <aside class="sidebar">
-        <!--Botões da categorias-->
-        <h1>Categoria</h1>
-        <hr>
-        <nav>
-            <!--Botões Laterais do Sidebar-->
-            <button class="menu-item active" data-category="computadores">Computadores</button>
-            <button class="menu-item" data-category="hardware">Hardware</button>
-            <button class="menu-item" data-category="perifericos">Periféricos</button>
-            <button class="menu-item" data-category="monitores">Monitores</button>
-        </nav>
-    </aside>
-    <!--Painel Central-->
-    <main class="main-content">
-        <section class="page" id="catalogo">
-            <!--Grid de Produtos-->
-            <div class="product-grid" id="product-grid"></div>
-        </section>
-    </main>
-    <footer>©Arc Tecnologic - Álex Nery</footer>
-    
+    <div class="container-fluid layout-loja">
+    <div class="row">
+
+        <aside class="col-12 col-md-3 col-lg-2 mb-3">
+            <div class="bg-black bg-opacity-75 rounded-3 p-3">
+                <h2 class="h5 text-warning text-center">Categorias</h2>
+                <hr>
+                <div class="d-flex flex-md-column flex-wrap gap-2">
+                    <button class="btn btn-outline-warning rounded-pill text-start active" data-category="computadores">Computadores</button>
+                    <button class="btn btn-outline-warning rounded-pill text-start" data-category="hardware">Hardware</button>
+                    <button class="btn btn-outline-warning rounded-pill text-start" data-category="perifericos">Periféricos</button>
+                    <button class="btn btn-outline-warning rounded-pill text-start" data-category="monitores">Monitores</button>
+                </div>
+            </div>
+        </aside>
+
+        <main class="col-12 col-md-9 col-lg-10">
+            <section class="page" id="catalogo">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-3" id="product-grid"></div>
+            </section>
+        </main>
+
+    </div>
+</div>
+
+<footer class="footer-cart">©Arc Tecnologic - Álex Nery</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/produtos.js"></script>
     <script src="js/carrinho.js"></script>
     <script src="js/script.js"></script>

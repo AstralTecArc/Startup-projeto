@@ -21,35 +21,6 @@ body {
     background-attachment: fixed;
 }
 
-/*Ajuste imagem do Top*/
-.logo-topbar img {
-    height: 50px;
-    width: auto;
-}
-
-/*Ajuste da Barra*/
-.topbar {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 80px;
-    z-index: 10;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0 30px;
-    background-color: rgba(0, 0, 0, 0.85);
-    border-bottom: 1px solid rgba(255, 200, 0, 0.3);
-}
-
-
-.topbar-actions nav {
-    display: flex;
-    gap: 10px;
-}
-
 .main-content {
     margin-left: 240px;
     margin-top: 80px;
@@ -280,3 +251,19 @@ footer {
     font-weight: bold;
     margin-top: 20px;
 }
+
+/* Barra do topo com a altura que o resto do layout espera */
+.navbar {
+    min-height: 80px;
+}
+
+/* Link ativo em formato de pílula amarela */
+.navbar .nav-link.active {
+    background-color: var(--bs-warning);
+    color: #000;
+    border-radius: 999px;
+    padding-left: 18px;
+    padding-right: 18px;
+}
+
+.layout-loja { padding-top: 96px; }

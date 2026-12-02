@@ -1,34 +1,46 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="icon" type="image/png" href="Imagens/Logo-Aba.png">
-        <!--Logo na Aba-->
-        <title>Meu Carrinho | Arc Tecnologic</title>
-        <!--Nome na Aba-->
-        <link rel="stylesheet" href="css/style.css">
-        <!--Interligando o Css-->
-    </head>
+<html lang="pt-br" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="Imagens/Logo-Aba.png">
+    <!--Logo na Aba-->
+    <title>Meu Carrinho | Arc Tecnologic</title>
+    <!--Nome na Aba-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="css/style.css">
+    <!--Interligando o Css-->
+</head>
+
 <body>
 
     <!--Logo TopBar-->
-    <header class="topbar">
-        <div class="logo-topbar">
-            <img src="Imagens/Tec-Arc.png" alt="Arc_Tecnologic">
-            <!-- Imagem da Logo no topo da aba-->
+    <nav class="navbar navbar-expand-lg bg-black border-bottom border-warning-subtle fixed-top">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="index.html">
+            <img src="Imagens/Tec-Arc.png" alt="Arc Tecnologic" height="40">
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menuTopo"
+                aria-controls="menuTopo" aria-expanded="false" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="menuTopo">
+                <ul class="navbar-nav gap-lg-2">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="compras.html">Minhas Compras</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="carrinho.html">Meu Carrinho</a></li>
+                    <li class="nav-item"><a class="nav-link" href="conta.html">Conta</a></li>
+            </ul>
         </div>
 
-        <!--Área do usuário-->
-        <div class="topbar-actions">
-            <nav>
-                <a class="menu-item" href="index.html">Início</a>
-                <a class="menu-item" href="compras.html">Minhas Compras</a>
-                <a class="menu-item active" href="carrinho.html">Meu Carrinho</a>
-                <a class="menu-item" href="conta.html">Conta</a>
-            </nav>
-        </div>
-    </header>
+    </div>
+</nav>
 
     <!-- Conteúdo principal -->
     <main class="main-cart">
@@ -42,6 +54,7 @@
     <footer class="footer-cart">©Arc Tecnologic - Álex Nery</footer>
 
     <!-- Adesão do JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/produtos.js"></script>
     <script src="js/carrinho.js"></script>
     <script src="js/pagina-carrinho.js"></script>

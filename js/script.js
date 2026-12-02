@@ -1,14 +1,3 @@
-//Verificando se o Java esta funcionando
-console.log("scripts.js carregou!")
-
-//Seleciona todos os botões do menu
-const menuItems = document.querySelectorAll(".menu-item");
-console.log(menuItems.length);
-
-
-//Seleciona todas as telas
-const page = document.querySelectorAll(".page");
-
 //Local dos Cards
 const grade = document.querySelector("#product-grid")
 
@@ -28,12 +17,16 @@ function desenharProdutos(categoria) {
 
     fitrados.forEach(function (produto) { //Para cada Produto da lista
 
+        const coluna = document.createElement("div");
+        coluna.className = "col";
+
         const foto = document.createElement("img")
         foto.src = produto.imagem                       //Endereço da Imagem
         foto.alt = produto.nome                         //Texto da Imagem
 
         const card = document.createElement("article"); //Tag <article>
         card.className = ("product-card");              //Dá a classe a tela
+        card.className = "product-card h-100";
 
         const titulo = document.createElement("h3"); //Tag h3
         titulo.textContent = produto.nome;           //Escreve o nome dentro
@@ -59,10 +52,11 @@ function desenharProdutos(categoria) {
         card.appendChild(descricao); //Descrição
         card.appendChild(preco);     //Preço
         card.appendChild(botao);     //Botão
-        grade.appendChild(card);     //Card dentro da grade
+        coluna.appendChild(card);    //Card dentro de coluna
+        grade.appendChild(coluna);   //Coluna dentro da grade
     });
 }
-const botoesCategoria = document.querySelectorAll(".sidebar .menu-item"); //Lê o data-category
+const botoesCategoria = document.querySelectorAll("[data-category]"); //Lê o data-category
 
 botoesCategoria.forEach(function (botaoCategoria) { //Desenha a categoria selecionada
 
