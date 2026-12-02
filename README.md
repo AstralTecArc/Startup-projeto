@@ -1,2 +1,2 @@
-# Desenvolvedor Java - ArcTecnologic - Site 
-Este git tem como função de demostra o aprendizado ao logo do curso e também ser usado para demostrar os projetos e atividades feitas.
+# Desenvolvedor Java - ArcTecnologic - Site com Bootstrap
+Esta branch foi criada para que possa ser operado em aparelhos moveis e outros mobiles.
